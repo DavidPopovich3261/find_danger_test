@@ -1,0 +1,25 @@
+{
+  "name": "find_danger_test",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000f\u0000i\u0000n\u0000d\u0000_\u0000d\u0000a\u0000n\u0000g\u0000e\u0000r\u0000_\u0000t\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000",
+  "main": "menu.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavidPopovich3261/find_danger_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DavidPopovich3261/find_danger_test/issues"
+  },
+  "homepage": "https://github.com/DavidPopovich3261/find_danger_test#readme",
+  "dependencies": {
+    "analiza-sync": "^1.0.1",
+    "fs": "^0.0.1-security"
+  }
+}
